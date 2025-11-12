@@ -1,0 +1,1 @@
+CON_News_v4.1_PRO - Upload the contents of this folder to the root of your GitHub Pages repository. Login: adm / adm. To enable real RSS sources, provide a simple server proxy and edit assets/app_v4.js fetchFeeds().
